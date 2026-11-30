@@ -47,6 +47,7 @@
 | [Notion](https://www.notion.so/) | Write, plan, collaborate, and get organized | Free or $48/year |
 | [Raindrop](https://raindrop.io/) | For your inspiration, read later, media and stuff | Free or $28/year |
 | [Karakeep](https://github.com/karakeep-app/karakeep) | A self-hostable bookmark-everything app with automatic tagging and full text search | FOSS |
+| [Gistr](https://gistr.so/) | AI notebook that saves links, videos, articles, PDFs and podcasts, can auto-save browser bookmarks, and answers questions with citations | Free or paid |
 
 # Visual Organization
 
